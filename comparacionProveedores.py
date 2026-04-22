@@ -28,7 +28,7 @@ print("CSV encontrado:", csv_file)
 # =========================
 def leer_csv_inteligente(ruta):
     # intento automático
-    df = pd.read_csv(ruta, encoding="latin1", sep=None, engine="python")
+    df = pd.read_csv(ruta, encoding="utf-8-sig", sep=None, engine="python")
 
     # si todo viene en una sola columna
     if len(df.columns) == 1:
